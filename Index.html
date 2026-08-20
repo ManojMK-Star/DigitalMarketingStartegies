@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Why Your Business Needs a Digital Marketing Agency</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#14162B;
+    --ink-soft:#20233F;
+    --paper:#EEF0F4;
+    --paper-dim:#DBDEE8;
+    --lime:#D4FF3D;
+    --coral:#FF4D6D;
+    --muted:#8890A8;
+    --rule: rgba(20,22,43,0.12);
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Inter',sans-serif;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  ::selection{background:var(--lime);color:var(--ink);}
+
+  a{color:inherit;}
+
+  .wrap{
+    max-width:760px;
+    margin:0 auto;
+    padding:0 28px;
+  }
+
+  /* ---------- NAV ---------- */
+  nav{
+    position:sticky; top:0; z-index:50;
+    background:rgba(238,240,244,0.85);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--rule);
+  }
+  nav .wrap{
+    max-width:900px;
+    display:flex; align-items:center; justify-content:space-between;
+    padding-top:16px; padding-bottom:16px;
+  }
+  .brand{
+    font-family:'JetBrains Mono',monospace;
+    font-size:13px;
+    letter-spacing:0.06em;
+    display:flex;align-items:center;gap:8px;
+  }
+  .brand .dot{
+    width:8px;height:8px;border-radius:50%;
+    background:var(--coral);
+    box-shadow:0 0 0 4px rgba(255,77,109,0.15);
+  }
+  nav .cta{
+    font-family:'JetBrains Mono',monospace;
+    font-size:12px;
+    letter-spacing:0.04em;
+    border:1px solid var(--ink);
+    padding:8px 14px;
+    border-radius:20px;
+    text-decoration:none;
+    transition:background .2s ease, color .2s ease;
+  }
+  nav .cta:hover{background:var(--ink); color:var(--paper);}
+
+  /* ---------- HERO ---------- */
+  header.hero{
+    max-width:900px;
+    margin:0 auto;
+    padding:64px 28px 40px;
+    position:relative;
+  }
+  .eyebrow{
+    font-family:'JetBrains Mono',monospace;
+    font-size:12px;
+    letter-spacing:0.12em;
+    text-transform:uppercase;
+    color:var(--coral);
+    display:flex;align-items:center;gap:10px;
+    margin-bottom:22px;
+  }
+  .eyebrow::before{
+    content:"";
+    width:22px;height:1px;
+    background:var(--coral);
+  }
+  h1.title{
+    font-family:'Fraunces',serif;
+    font-weight:500;
+    font-size:clamp(38px, 6.4vw, 68px);
+    line-height:1.04;
+    letter-spacing:-0.01em;
+    max-width:15ch;
+  }
+  h1.title em{
+    font-style:italic;
+    font-weight:300;
+    color:var(--ink-soft);
+  }
+  .dek{
+    margin-top:26px;
+    font-size:18px;
+    color:#454863;
+    max-width:46ch;
+  }
+
+  /* signal / reach visual */
+  .signal{
+    position:absolute;
+    right:28px; top:50px;
+    width:180px; height:180px;
+    display:flex;align-items:center;justify-content:center;
+  }
+  .signal svg{width:100%;height:100%;overflow:visible;}
+  .signal circle.core{fill:var(--coral);}
+  .signal circle.ring{
+    fill:none; stroke:var(--ink); stroke-width:1;
+    opacity:0;
+    transform-origin:center;
+    animation:pulse 3.2s cubic-bezier(.2,.6,.2,1) infinite;
+  }
+  .signal circle.ring.r2{animation-delay:.9s;}
+  .signal circle.ring.r3{animation-delay:1.8s;}
+  @keyframes pulse{
+    0%{ r:14; opacity:.65; stroke-width:1.6;}
+    100%{ r:86; opacity:0; stroke-width:.4;}
+  }
+  @media (max-width:760px){ .signal{display:none;} }
+
+  .meta-row{
+    display:flex; gap:22px; margin-top:36px;
+    font-family:'JetBrains Mono',monospace;
+    font-size:12px; color:var(--muted);
+    border-top:1px solid var(--rule);
+    padding-top:18px;
+  }
+
+  /* ---------- ARTICLE ---------- */
+  main{padding-bottom:40px;}
+  .lede{
+    font-family:'Fraunces',serif;
+    font-size:22px;
+    font-weight:400;
+    line-height:1.5;
+    color:var(--ink);
+    padding:44px 0 8px;
+    border-top:1px solid var(--rule);
+    margin-top:8px;
+  }
+  section.block{padding-top:52px;}
+  h2{
+    font-family:'Fraunces',serif;
+    font-weight:500;
+    font-size:30px;
+    letter-spacing:-0.01em;
+    margin-bottom:20px;
+    display:flex; align-items:baseline; gap:12px;
+  }
+  h2 .tag{
+    font-family:'JetBrains Mono',monospace;
+    font-size:12px;
+    color:var(--coral);
+    font-weight:400;
+    letter-spacing:.06em;
+  }
+  p{font-size:16.5px; color:#3B3E56; margin-bottom:16px;}
+  p.lead-in{font-size:17px;}
+
+  /* service tag list */
+  .services{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:0;
+    margin-top:24px;
+    border-top:1px solid var(--rule);
+  }
+  .service{
+    display:grid;
+    grid-template-columns:120px 1fr;
+    gap:24px;
+    padding:20px 0;
+    border-bottom:1px solid var(--rule);
+    align-items:baseline;
+  }
+  .service .tag{
+    font-family:'JetBrains Mono',monospace;
+    font-size:12px;
+    letter-spacing:.04em;
+    color:var(--coral);
+    text-transform:uppercase;
+  }
+  .service .desc strong{
+    font-family:'Inter',sans-serif;
+    font-weight:600;
+    display:block;
+    margin-bottom:4px;
+    font-size:16.5px;
+  }
+  .service .desc span{color:#3B3E56; font-size:15.5px;}
+
+  @media (max-width:560px){
+    .service{grid-template-columns:1fr;}
+  }
+
+  /* numbered benefits — genuinely ranked list */
+  .benefits{counter-reset:benefit; margin-top:26px;}
+  .benefit{
+    display:grid;
+    grid-template-columns:56px 1fr;
+    gap:18px;
+    padding:22px 0;
+    border-top:1px solid var(--rule);
+  }
+  .benefit:last-child{border-bottom:1px solid var(--rule);}
+  .benefit .num{
+    counter-increment:benefit;
+    font-family:'Fraunces',serif;
+    font-size:28px;
+    color:var(--paper-dim);
+    -webkit-text-stroke:1px var(--ink);
+    color:transparent;
+  }
+  .benefit .num::before{content: counter(benefit, decimal-leading-zero);}
+  .benefit h3{
+    font-family:'Inter',sans-serif;
+    font-size:17px;
+    font-weight:600;
+    margin-bottom:6px;
+  }
+  .benefit p{margin-bottom:0; font-size:15.5px;}
+
+  /* checklist */
+  .checklist{margin-top:22px; list-style:none;}
+  .checklist li{
+    padding:14px 0 14px 30px;
+    border-top:1px solid var(--rule);
+    position:relative;
+    font-size:16px;
+    color:#3B3E56;
+  }
+  .checklist li:last-child{border-bottom:1px solid var(--rule);}
+  .checklist li::before{
+    content:"";
+    position:absolute; left:0; top:20px;
+    width:9px;height:9px;
+    background:var(--lime);
+    border:1px solid var(--ink);
+  }
+
+  blockquote{
+    font-family:'Fraunces',serif;
+    font-style:italic;
+    font-size:24px;
+    line-height:1.45;
+    color:var(--ink);
+    border-left:2px solid var(--coral);
+    padding-left:24px;
+    margin:44px 0;
+  }
+
+  /* ---------- CTA / FOOTER ---------- */
+  .closing{
+    margin-top:70px;
+    background:var(--ink);
+    color:var(--paper);
+    padding:64px 0 56px;
+  }
+  .closing .wrap{max-width:760px;}
+  .closing .eyebrow{color:var(--lime);}
+  .closing .eyebrow::before{background:var(--lime);}
+  .closing h2{
+    color:var(--paper);
+    font-size:clamp(28px,4.5vw,42px);
+    max-width:16ch;
+  }
+  .closing p{color:#B9BDD3; max-width:48ch; font-size:16.5px;}
+  .closing .btn{
+    display:inline-flex; align-items:center; gap:10px;
+    margin-top:28px;
+    background:var(--lime);
+    color:var(--ink);
+    font-family:'JetBrains Mono',monospace;
+    font-size:13px;
+    letter-spacing:.04em;
+    padding:14px 22px;
+    text-decoration:none;
+    transition:transform .18s ease;
+  }
+  .closing .btn:hover{transform:translateX(4px);}
+
+  footer{
+    padding:26px 0 50px;
+    font-family:'JetBrains Mono',monospace;
+    font-size:11px;
+    color:var(--muted);
+    display:flex; justify-content:space-between;
+  }
+  footer .wrap{
+    max-width:760px;
+    display:flex; justify-content:space-between;
+    width:100%;
+  }
+
+  /* reveal on scroll */
+  .reveal{
+    opacity:0; transform:translateY(14px);
+    transition:opacity .6s ease, transform .6s ease;
+  }
+  .reveal.in{opacity:1; transform:translateY(0);}
+
+  @media (prefers-reduced-motion: reduce){
+    .signal circle.ring{animation:none; opacity:.35;}
+    .reveal{opacity:1; transform:none; transition:none;}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <div class="brand"><span class="dot"></span> SIGNAL&nbsp;&amp;&nbsp;REACH — MARKETING JOURNAL</div>
+    <a class="cta" href="#talk">Start a project</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="signal" aria-hidden="true">
+    <svg viewBox="0 0 200 200">
+      <circle class="ring r1" cx="100" cy="100" r="14"></circle>
+      <circle class="ring r2" cx="100" cy="100" r="14"></circle>
+      <circle class="ring r3" cx="100" cy="100" r="14"></circle>
+      <circle class="core" cx="100" cy="100" r="7"></circle>
+    </svg>
+  </div>
+  <div class="eyebrow">Growth &amp; Strategy · 6 min read</div>
+  <h1 class="title">Why your business needs <em>a digital marketing agency</em></h1>
+  <p class="dek">Having a website isn't enough anymore. Here's what an agency actually does — and why doing it alone gets harder every year.</p>
+  <div class="meta-row">
+    <span>ISSUE NO. 014</span>
+    <span>MARKETING JOURNAL</span>
+    <span>UPDATED AUG 2026</span>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <p class="lede reveal">In today's crowded online marketplace, simply having a website isn't enough. Customers are scrolling through social media, searching Google, and reading reviews before they ever decide to buy — and if your business isn't showing up in those moments, someone else is. That's where a digital marketing agency comes in.</p>
+
+  <section class="block reveal">
+    <h2>What an agency actually does <span class="tag">/ services</span></h2>
+    <p class="lead-in">A digital marketing agency helps businesses grow their online presence and reach the right customers at the right time. This usually includes:</p>
+
+    <div class="services">
+      <div class="service">
+        <div class="tag">SEO</div>
+        <div class="desc"><strong>Search Engine Optimization</strong><span>Helping your website rank higher on Google so people can actually find you.</span></div>
+      </div>
+      <div class="service">
+        <div class="tag">Social</div>
+        <div class="desc"><strong>Social Media Marketing</strong><span>Building your brand's presence on platforms like Instagram, Facebook, and LinkedIn.</span></div>
+      </div>
+      <div class="service">
+        <div class="tag">PPC</div>
+        <div class="desc"><strong>Pay-Per-Click Advertising</strong><span>Running targeted ads that bring in traffic and leads quickly.</span></div>
+      </div>
+      <div class="service">
+        <div class="tag">Content</div>
+        <div class="desc"><strong>Content Marketing</strong><span>Creating blogs, videos, and graphics that build trust with your audience.</span></div>
+      </div>
+      <div class="service">
+        <div class="tag">Email</div>
+        <div class="desc"><strong>Email Marketing</strong><span>Nurturing leads and keeping customers engaged over time.</span></div>
+      </div>
+      <div class="service">
+        <div class="tag">Data</div>
+        <div class="desc"><strong>Analytics &amp; Reporting</strong><span>Tracking what's working (and what's not) so every dollar spent has a purpose.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block reveal">
+    <h2>Why not just do it yourself?</h2>
+    <p>Many small business owners try to handle marketing on their own — and that's a great starting point. But digital marketing is constantly changing. Algorithms update, trends shift, and new platforms emerge every year. An agency stays on top of these changes so you don't have to, freeing you up to focus on running your business.</p>
+  </section>
+
+  <blockquote class="reveal">Digital marketing isn't a one-time project — it's an ongoing process of building visibility, trust, and relationships with your audience.</blockquote>
+
+  <section class="block reveal">
+    <h2>The benefits of hiring an agency <span class="tag">/ ranked</span></h2>
+    <div class="benefits">
+      <div class="benefit">
+        <div class="num"></div>
+        <div>
+          <h3>Expertise on demand</h3>
+          <p>Instead of hiring an entire in-house team, you get access to specialists in SEO, design, copywriting, and ads all at once.</p>
+        </div>
+      </div>
+      <div class="benefit">
+        <div class="num"></div>
+        <div>
+          <h3>Cost-effective growth</h3>
+          <p>Agencies often deliver a better return on investment than a scattered, DIY approach.</p>
+        </div>
+      </div>
+      <div class="benefit">
+        <div class="num"></div>
+        <div>
+          <h3>Data-driven decisions</h3>
+          <p>Good agencies don't guess — they test, measure, and optimize based on real numbers.</p>
+        </div>
+      </div>
+      <div class="benefit">
+        <div class="num"></div>
+        <div>
+          <h3>Time savings</h3>
+          <p>You get your time back to focus on products, service, and customers.</p>
+        </div>
+      </div>
+      <div class="benefit">
+        <div class="num"></div>
+        <div>
+          <h3>Fresh perspective</h3>
+          <p>An outside team can spot opportunities you might miss simply because you're too close to your own brand.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block reveal">
+    <h2>Choosing the right agency for you</h2>
+    <p>Not all agencies are the same. When choosing one, look for:</p>
+    <ul class="checklist">
+      <li>A clear track record with case studies or client results</li>
+      <li>Transparent pricing and reporting</li>
+      <li>Good communication and responsiveness</li>
+      <li>Experience in your specific industry (a bonus, not always a must)</li>
+    </ul>
+  </section>
+
+</main>
+
+<div class="closing" id="talk">
+  <div class="wrap reveal">
+    <div class="eyebrow">Final thought</div>
+    <h2>Ready to grow your online presence?</h2>
+    <p>The right digital marketing partner can make all the difference — turning visibility into trust, and trust into customers.</p>
+    <a class="btn" href="#">Start a conversation →</a>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <span>SIGNAL &amp; REACH JOURNAL</span>
+    <span>© 2026</span>
+  </div>
+</footer>
+
+<script>
+  const items = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, {threshold:0.12});
+  items.forEach(i=>io.observe(i));
+</script>
+
+</body>
+</html>
